@@ -1,0 +1,59 @@
+# Python 运行缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+
+# 演示数据随 v1.0.0 一并发布（经用户确认无保密信息）
+# 仅排除 SQLite 运行时旁文件、备份与临时目录
+data/rd_cost.db-*
+data/*.bak*
+data/backup/
+data/tmp/
+
+# WorkBuddy 项目记忆与本地开发数据（本地保留，不发布）
+.workbuddy/
+
+# 备份 / 临时 / 缓存（按项目约定外置，不入库）
+backup/
+tmp/
+cache/
+*.bak
+*.bak-*
+*.old
+*.orig
+*.swp
+*.swo
+*~
+
+# 内部文档与开发记录（只允许保存在项目之外的约定目录，不随项目分发）
+AGENTS.md
+ROADMAP.md
+CHANGELOG.md
+CONTRIBUTING.md
+SECURITY.md
+改造方案-*.md
+doc/
+tools/regression.py
+static/_nav_probe.html
+
+# 文档中间产物
+doc/_doc.html
+doc/_dict.md
+
+# 环境与密钥
+.env
+.env.*
+*.pem
+*.key
+
+# 编辑器与操作系统
+.idea/
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
